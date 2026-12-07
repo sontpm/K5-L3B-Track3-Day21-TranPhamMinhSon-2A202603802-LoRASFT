@@ -4,7 +4,7 @@ Tên nhóm: Cá nhân · Lớp: L3B · Repo: K5-L3B-Track3-Day21-TranPhamMinhSon
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | Trần Phạm Minh Sơn (trưởng nhóm) | 2A202603802 | Thực hiện toàn bộ bài lab | chưa |
+| 1 | Trần Phạm Minh Sơn (trưởng nhóm) | 2A202603802 | Thực hiện toàn bộ bài lab | Đã nộp |
 
 # Cá nhân
 
